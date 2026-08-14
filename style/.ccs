@@ -1,0 +1,115 @@
+body {
+    font-family: sans-serif;
+    background-color: white;
+}
+
+header {
+    justify-content: space-between;
+    padding: ;
+    margin-bottom: 20px;
+    background-color: blue;
+    display: flex;
+}
+
+.button {
+    background-color: red;
+    color:black ;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+nav {
+    border-top: 5px solid white;
+    border-bottom: 5px solid white;
+    padding: 25px 100px 25px 95px;
+    justify-content: space-between;
+    display: flex;
+    background-color: blue;
+    display: flex;
+}
+
+.nav-link {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-top:40px ;
+    margin-bottom:40px ;
+}
+
+p {
+    font-size: 24px;
+}
+
+.info {
+    flex-wrap: wrap;
+    width: 1100px;
+    margin: 0px;
+    display: flex;
+    gap: 20px;
+}
+
+article {
+    background-color: white;
+    padding:15px ;
+    width: 400px;
+    margin:15px ;
+align-items: center;
+}
+article h2{text-align: center;}
+.article-but1 {
+    text-decoration: none;
+    background-color: brown;
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px 75px 10px 75px;
+}
+
+footer {
+    background-color: white;
+    padding: ;
+    display: flex;
+    background-color: blue;
+}
+
+footer a {
+    margin-right: ;
+}
+
+footer p {
+    font-size: 24px;
+}
+main{background-color: blue;}
+header-img{height: 40px;}
+article p{text-align: center;}
+.article-but2 {
+    text-decoration: none;
+    background-color: rgb(72, 255, 0);
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px 75px 10px 75px;
+}.article-but3 {
+    text-decoration: none;
+    background-color: rgb(0, 13, 255);
+    color: rgb(0, 213, 255);
+    font-size: 24px;
+    text-align: center;
+    padding: 10px 75px 10px 75px;
+}.article-but4 {
+    text-decoration: none;
+    background-color: rgb(255, 0, 166);
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px 75px 10px 75px;
+}
